@@ -21,8 +21,8 @@ def explorer_donnees(df):
 
 
 # 3. Nettoyage des données
-def nettoyer_donnees(df):
 
+def normaliser_texte(df):
     df = df.copy()
 
     # Normalisation du texte
@@ -31,7 +31,9 @@ def nettoyer_donnees(df):
 
     for colonne in ["raison_sociale", "segment", "charge_affaire"]:
         df[colonne] = df[colonne].str.upper()
+    return df
 
+def supprimer_champs_vides(df):
     # Définir les colonnes obligatoires
     colonnes_obligatoires = [
         "raison_sociale",
@@ -48,28 +50,35 @@ def nettoyer_donnees(df):
         (df[colonnes_obligatoires] == "")
     ).any(axis=1)
 
-    rejets_champ_vide = vides.sum()
+    nombre_rejets = int(vides.sum())
 
     df = df.loc[~vides].copy()
+    return df, nombre_rejets
 
+def valider_siren(df):
     # Validation des SIREN
     siren_invalide = ~df["siren"].str.fullmatch(
         r"[0-9]{9}", na=False
     )
 
-    rejets_siren = siren_invalide.sum()
+    nombre_rejets = int(siren_invalide.sum())
 
     df = df.loc[~siren_invalide].copy()
-
+    return df, nombre_rejets
+def valider_departements(df):
     # Validation des départements
     departement_invalide = ~df["departement"].str.fullmatch(
         r"[0-9]{2}", na=False
     )
 
-    rejets_departement = departement_invalide.sum()
+    nombre_rejets = departement_invalide.sum()
 
     df = df.loc[~departement_invalide].copy()
 
+    return df, nombre_rejets
+def valider_dates(df):
+
+    df = df.copy()
     # Vérification du format des dates
     format_valide = df["date_contact"].str.fullmatch(
         r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
@@ -86,25 +95,34 @@ def nettoyer_donnees(df):
     # Identification des dates invalides
     date_invalide = ~format_valide | df["date_contact"].isna()
 
-    rejets_date = date_invalide.sum()
+    nombre_rejets = date_invalide.sum()
 
     df = df.loc[~date_invalide].copy()
-
+    return df, nombre_rejets
+def supprimer_doublons(df):
     # Suppression des doublons
     doublons = df.duplicated()
 
-    rejets_doublons = doublons.sum()
+    nombre_rejets = doublons.sum()
 
     df = df.drop_duplicates().copy()
+    return df, nombre_rejets
 
-    # Dictionnaire des rejets
-    rejets = {
-        "champ_vide": int(rejets_champ_vide),
-        "siren_invalide": int(rejets_siren),
-        "departement_invalide": int(rejets_departement),
-        "date_invalide": int(rejets_date),
-        "doublon": int(rejets_doublons)
-    }
+def nettoyer_donnees(df):
+
+    rejets = {}
+
+    df = normaliser_texte(df)
+
+    df, rejets["champ_vide"] = supprimer_champs_vides(df)
+
+    df, rejets["siren_invalide"] = valider_siren(df)
+
+    df, rejets["departement_invalide"] = valider_departements(df)
+
+    df, rejets["date_invalide"] = valider_dates(df)
+
+    df, rejets["doublon"] = supprimer_doublons(df)
 
     return df, rejets
 
@@ -130,55 +148,60 @@ def calculer_bilan(nombre_initial, df, rejets):
     return bilan
 
 
-# 5. Test du module
+def afficher_exploration(informations):
+
+     print("===== EXPLORATION DES DONNEES =====")
+
+     for cle, valeur in informations.items():
+            print(cle, ":", valeur)
+
+def afficher_bilan(bilan):
+        print("\n===== BILAN DU NETTOYAGE =====")
+
+        print("Nombre de lignes initiales :", bilan["nombre_initial"])
+        print("Nombre de lignes conservées :", bilan["nombre_conserve"])
+        print("Nombre de lignes rejetées :", bilan["total_rejets"])
+
+        print("\nDétail des rejets par motif :")
+
+        for motif, nombre in bilan["rejets_par_motif"].items():
+            print(motif, ":", nombre)
+
+        print("\nTaux de rejet :", bilan["taux_rejet"], "%")
+def verifier_resultats(nombre_initial, df, bilan):
+        print("\n===== VERIFICATION =====")
+
+        print("Cohérence des compteurs :")
+        print(nombre_initial == len(df) + bilan["total_rejets"])
+
+        print("\nValeurs manquantes restantes :")
+        print(df.isna().sum())
+
+        print("\nDoublons restants :")
+        print(df.duplicated().sum())
+
+        print("\nTypes des colonnes :")
+        print(df.dtypes)
+
+        print("\nAperçu des données nettoyées :")
+        print(df.head())
+
 if __name__ == "__main__":
 
     # Lecture
     df = lire_csv("dataset.csv")
-
     nombre_initial = len(df)
 
     # Exploration
     informations = explorer_donnees(df)
-
-    print("===== EXPLORATION DES DONNEES =====")
-
-    for cle, valeur in informations.items():
-        print(cle, ":", valeur)
+    afficher_exploration(informations)
 
     # Nettoyage
     df_propre, rejets = nettoyer_donnees(df)
 
     # Bilan
     bilan = calculer_bilan(nombre_initial, df_propre, rejets)
+    afficher_bilan(bilan)
 
-    print("\n===== BILAN DU NETTOYAGE =====")
-
-    print("Nombre de lignes initiales :", bilan["nombre_initial"])
-    print("Nombre de lignes conservées :", bilan["nombre_conserve"])
-    print("Nombre de lignes rejetées :", bilan["total_rejets"])
-
-    print("\nDétail des rejets par motif :")
-
-    for motif, nombre in rejets.items():
-        print(motif, ":", nombre)
-
-    print("\nTaux de rejet :", bilan["taux_rejet"], "%")
-
-    # Vérification des résultats
-    print("\n===== VERIFICATION =====")
-
-    print("Cohérence des compteurs :")
-    print(nombre_initial == len(df_propre) + bilan["total_rejets"])
-
-    print("\nValeurs manquantes restantes :")
-    print(df_propre.isna().sum())
-
-    print("\nDoublons restants :")
-    print(df_propre.duplicated().sum())
-
-    print("\nTypes des colonnes :")
-    print(df_propre.dtypes)
-
-    print("\nAperçu des données nettoyées :")
-    print(df_propre.head())
+    # Vérification
+    verifier_resultats(nombre_initial, df_propre, bilan)
