@@ -1,8 +1,8 @@
-import lecture as read
 import numpy as np
 import pandas as pd
+from . import lecture as read
+from . import enrichissement
 
-import enrichissement
 
 #Fonction : Tous les fichier deja nettoye pour commencer l'analyse 
 def analyse_nettoyage(chemin):
@@ -27,7 +27,11 @@ def avg_and_med (df):
 
     #delais des jours en utilisant dt.days de pandas qui renvoie les jours en entier 
     delay = (contact_day - annouce_day).dt.days
+    delay_valide = delay.dropna().to_numpy()
 
+    if len(delay_valide) == 0:
+        return None, None
+    
     #calcul de la mediane et de la moyenne avec Numpy
     avg = np.nanmean(delay)
     median = np.nanmedian(delay)
@@ -46,7 +50,7 @@ def top_5_none_annoucement(df):
 if __name__ == "__main__":   
     df_propre = analyse_nettoyage("dataset.csv")
 
-    df_enrichi = enrichissement.enrich_prospects(df_propre)
+    df_enrichi, appels_api = enrichissement.enrich_prospects(df_propre)
 
     print("--- Question 5 ---")
     print(stat_prospect(df_enrichi))
