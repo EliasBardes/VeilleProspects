@@ -2,6 +2,8 @@ import lecture as read
 import numpy as np
 import pandas as pd
 
+import enrichissement
+
 #Fonction : Tous les fichier deja nettoye pour commencer l'analyse 
 def analyse_nettoyage(chemin):
     df_cleaned, reject = read.nettoyer_donnees(read.lire_csv(chemin))
@@ -41,22 +43,16 @@ def top_5_none_annoucement(df):
 
 
 
-if __name__ == "__main__":
-    df_test = analyse_nettoyage("dataset.csv")
+if __name__ == "__main__":   
+    df_propre = analyse_nettoyage("dataset.csv")
 
-    # Simulation temporaire de l'étape 3 en attnte de reponse donc aléatoire pour les donné avec une seed pour avoir le meme aléatoire 
-    np.random.seed(42)
-    df_test["categorie"] = np.random.choice(
-        ["avec annonce récente", "avec annonce ancienne", "sans annonce"],
-        size=len(df_test),
-    )
-    df_test["date_derniere_annonce"] = np.where(
-        df_test["categorie"] == "sans annonce", None, "2026-01-15"
-    )
+    df_enrichi = enrichissement.enrich_prospects(df_propre)
 
-    # Test de ta fonction
-    print(stat_prospect(df_test))
+    print("--- Question 5 ---")
+    print(stat_prospect(df_enrichi))
 
-    print(avg_and_med(df_test))
+    print("\n--- Question 6 ---")
+    print(avg_and_med(df_enrichi))
 
-    print(top_5_none_annoucement(df_test))
+    print("\n--- Question 7 ---")
+    print(top_5_none_annoucement(df_enrichi))
