@@ -7,6 +7,8 @@ from traitement.lecture import (
 from traitement.enrichissement import enrich_prospects
 from traitement.export import exporter_csv, exporter_json
 
+import traitement.analyse as analyse
+
 if __name__ == "__main__":
 
     df = lire_csv("dataset.csv")
@@ -35,3 +37,18 @@ if __name__ == "__main__":
     exporter_csv(df_enrichi, "rapport.csv")
     exporter_json({"appels_api": appels_api}, "rapport.json")
     print("Fichiers rapport.csv et rapport.json écrits")
+    
+    # <<==== Partie analyse ====>>
+    # Nettoyage des doublons afin d'évitez les doublons
+    df_enrichi["segment"] = df_enrichi["segment"].astype(str).str.strip().str.upper()
+    # 5. Nombre de prospect par segment et par catégorie 
+    print(analyse.stat_prospect(df_enrichi),end="\n\n\n\n")
+
+    # 6. Calcul de la médiane et de la moyenne  
+    avg, median = analyse.avg_and_med(df_enrichi)
+    print(f'La moyenne est de {avg} et la médiane est de {median}',end="\n\n\n\n")
+
+    # 7. Top 5 des département avec le plus de prospect sans annonce
+    top = analyse.top_5_none_annoucement(df_enrichi)
+    print("Top 5 des départements avec le plus de prospects sans annonce")
+    print(top.to_string())

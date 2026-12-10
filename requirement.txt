@@ -2,4 +2,4 @@ git bpandas==3.1.2
 numpy==2.5.5
 matplotlib==3.11.2
 ipykernel==7.4.0
-requests
+requests==2.34.2

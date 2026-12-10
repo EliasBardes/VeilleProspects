@@ -7,6 +7,8 @@ from datetime import datetime
 import pandas as pd
 import requests
 
+import time
+
 BODACC_API_URL = (
     "https://bodacc-datadila.opendatasoft.com/api/explore/v2.1/"
     "catalog/datasets/annonces-commerciales/records"
@@ -20,37 +22,31 @@ SANS_ANNONCE = {
 }
 
 
-def query_bodacc_siren(siren: str, limit: int = 20, timeout: int = 5) -> dict | None:
-    """Interroge BODACC pour un SIREN.
+def query_bodacc_siren(siren: str, limit: int = 20, timeout: int = 15) -> dict | None:
+    siren = str(siren).strip()
+    siren_espace = f"{siren[:3]} {siren[3:6]} {siren[6:]}"
 
-    Renvoie None si l'appel échoue (réseau, statut != 200, JSON invalide).
-    Renvoie {"total_count": 0, "results": []} si l'API répond sans annonce.
-    """
     params = {
-        "where": f'registre like "{siren}"',
-        "order_by": "dateparution desc",  # la 1re annonce est la plus récente
+        "where": f'registre like "{siren}" OR registre like "{siren_espace}"',
+        "order_by": "dateparution desc",
         "limit": limit,
     }
 
     try:
         response = requests.get(BODACC_API_URL, params=params, timeout=timeout)
-    except requests.RequestException:
+    except requests.RequestException as e:
+        print(f"[{siren}] exception : {e}")
         return None
 
     if response.status_code != 200:
+        print(f"[{siren}] HTTP {response.status_code} : {response.text[:200]}")
         return None
 
-    try:
-        data = response.json()
-    except ValueError:
-        return None
+    time.sleep(0.2)  # évite le 429
 
+    data = response.json()
     results = data.get("results", [])
-    if not results:  # cas normal : SIREN fictif
-        return {"total_count": 0, "results": []}
-
     return {"total_count": data.get("total_count", len(results)), "results": results}
-
 
 def summarize_announcements(api_payload: dict | None, recent_days: int = 365,
                             today: datetime | None = None) -> dict:

@@ -1,0 +1,289 @@
+raison_sociale,siren,departement,segment,date_contact,charge_affaire,nb_annonces,date_derniere_annonce,type_derniere_annonce,categorie,erreur_api
+Granit SA,626918586,34,Sante,2026-05-10,Garnier,0,,,sans annonce,False
+Riviere EURL,491684615,29,Services,2026-02-05,Fontaine,0,,,sans annonce,False
+Forge SAS,568975295,38,Commerce,2026-05-18,Simon,0,,,sans annonce,False
+Lagon SA,168575245,33,Transport,2026-06-12,Blanc,0,,,sans annonce,False
+Nacre SAS,444538217,17,BTP,2026-02-21,Rousseau,0,,,sans annonce,False
+Nacre EURL,168575245,76,Services,2026-05-02,Fournier,0,,,sans annonce,False
+Dauphine SARL,291992750,29,Sante,2026-06-16,Fontaine,0,,,sans annonce,False
+Ibis SARL,584137931,56,Numerique,2026-01-24,Bonnet,0,,,sans annonce,False
+Mistral SAS,339222855,67,Services,2026-02-21,Martin,0,,,sans annonce,False
+Kaolin SA,160865004,06,Commerce,2026-04-01,Bonnet,0,,,sans annonce,False
+Helios SARL,602646098,73,Commerce,2026-01-10,Martin,0,,,sans annonce,False
+Helios SA,630532471,25,Industrie,2026-05-11,Martin,0,,,sans annonce,False
+Granit SA,398636625,56,Industrie,2026-01-27,Michel,1,2010-06-10,Ventes et cessions,avec annonce ancienne,False
+Cedre SARL,568975295,29,Numerique,2026-05-18,Fournier,0,,,sans annonce,False
+Opale SARL,619693972,56,Commerce,2026-02-26,Lambert,0,,,sans annonce,False
+Lagon SA,247554669,49,Transport,2026-01-14,Vincent,0,,,sans annonce,False
+ Lagon SA ,801969145,33,  SERVICES  ,2026-06-21,Vincent,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Cedre SA,301549940,84,Transport,2026-04-14,Michel,0,,,sans annonce,False
+Jade SAS,865103320,67,Sante,2026-03-17,Dubois,0,,,sans annonce,False
+Granit SA,301549940,80,Industrie,2026-05-21,Lambert,0,,,sans annonce,False
+Prisme SAS,301549940,17,BTP,2026-01-01,Garnier,0,,,sans annonce,False
+Prisme EURL,611211133,44,Industrie,2026-05-12,Girard,0,,,sans annonce,False
+Helios SARL,894950595,38,Industrie,2026-06-09,Garnier,0,,,sans annonce,False
+Opale SARL,696352156,64,Commerce,2026-03-24,Fontaine,0,,,sans annonce,False
+Cedre SARL,611211133,13,BTP,2026-03-18,Fournier,0,,,sans annonce,False
+Granit EURL,191651907,74,Numerique,2026-05-10,Laurent,1,2011-09-02,Ventes et cessions,avec annonce ancienne,False
+Helios SARL,168575245,73,Sante,2026-02-19,Fournier,0,,,sans annonce,False
+Cedre SARL,894950595,66,Industrie,2026-05-24,Vincent,0,,,sans annonce,False
+Kaolin EURL,199870600,37,Industrie,2026-01-01,Moreau,0,,,sans annonce,False
+Atlas SA,619693972,25,Numerique,2026-04-19,Moreau,0,,,sans annonce,False
+Dauphine EURL,491684615,56,BTP,2026-06-06,Lambert,0,,,sans annonce,False
+Granit EURL,474558104,59,Numerique,2026-04-12,Blanc,0,,,sans annonce,False
+Riviere SARL,378316873,45,Industrie,2026-06-22,Laurent,0,,,sans annonce,False
+Riviere SAS,491684615,56,Numerique,2026-06-28,Laurent,0,,,sans annonce,False
+Forge SARL,611211133,80,Transport,2026-05-20,Bonnet,0,,,sans annonce,False
+Prisme SAS,160865004,45,Commerce,2026-05-07,Laurent,0,,,sans annonce,False
+Atlas EURL,301549940,84,Industrie,2026-04-05,Garnier,0,,,sans annonce,False
+Riviere SA,584137931,49,Industrie,2026-05-17,Dubois,0,,,sans annonce,False
+Everest SAS,626918586,64,Commerce,2026-06-03,Dubois,0,,,sans annonce,False
+Ibis SAS,865103320,21,Commerce,2026-06-17,Michel,0,,,sans annonce,False
+Granit SARL,801969145,68,BTP,2026-01-08,Rousseau,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Mistral SAS,568975295,26,Sante,2026-05-23,Durand,0,,,sans annonce,False
+Prisme SAS,398636625,84,Commerce,2026-03-17,Petit,1,2010-06-10,Ventes et cessions,avec annonce ancienne,False
+Dauphine EURL,455255191,45,Transport,2026-06-22,Rousseau,0,,,sans annonce,False
+Prisme EURL,602646098,06,Industrie,2026-02-28,Fournier,0,,,sans annonce,False
+Helios EURL,841099860,06,BTP,2026-05-14,Michel,0,,,sans annonce,False
+Riviere SA,140175774,21,BTP,2026-04-09,Simon,0,,,sans annonce,False
+Ibis EURL,665733892,44,Transport,2026-02-13,Blanc,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Atlas SAS,863090844,21,Industrie,2026-03-04,Fontaine,0,,,sans annonce,False
+Helios EURL,474558104,10,Services,2026-04-03,Dubois,0,,,sans annonce,False
+Mistral SAS,630532471,29,Industrie,2026-02-11,Michel,0,,,sans annonce,False
+Lagon EURL,409237903,26,Numerique,2026-04-23,Garnier,0,,,sans annonce,False
+Cedre EURL,455255191,06,Transport,2026-03-18,Laurent,0,,,sans annonce,False
+Cedre SA,801969145,67,BTP,2026-02-03,Roux,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Riviere SAS,626918586,76,Industrie,2026-04-10,Dubois,0,,,sans annonce,False
+Cedre SA,291992750,54,Commerce,2026-01-24,Petit,0,,,sans annonce,False
+Nacre SAS,250295016,33,Numerique,2026-02-05,Petit,0,,,sans annonce,False
+Dauphine EURL,491684615,75,Sante,2026-02-17,Vincent,0,,,sans annonce,False
+Helios SAS,626918586,86,BTP,2026-04-14,Rousseau,0,,,sans annonce,False
+Ibis EURL,455255191,59,Numerique,2026-05-15,Moreau,0,,,sans annonce,False
+Forge SA,841099860,29,Numerique,2026-04-21,Fournier,0,,,sans annonce,False
+Dauphine SA,168575245,26,Commerce,2026-04-21,Rousseau,0,,,sans annonce,False
+Opale SARL,247554669,67,Commerce,2026-01-22,Moreau,0,,,sans annonce,False
+Atlas EURL,611211133,21,Services,2026-02-14,Martin,0,,,sans annonce,False
+Nacre SAS,863090844,86,Transport,2026-04-19,Bonnet,0,,,sans annonce,False
+Helios SARL,801969145,64,Sante,2026-04-25,Michel,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Prisme SA,140175774,64,Transport,2026-04-03,Leroy,0,,,sans annonce,False
+Mistral SARL,291992750,13,Sante,2026-05-17,Chevalier,0,,,sans annonce,False
+Forge SARL,630532471,64,Sante,2026-06-01,Durand,0,,,sans annonce,False
+Cedre SARL,796195931,84,Sante,2026-02-11,Michel,0,,,sans annonce,False
+Mistral EURL,602646098,57,Sante,2026-04-07,Chevalier,0,,,sans annonce,False
+Helios SA,584137931,26,Services,2026-02-25,Chevalier,0,,,sans annonce,False
+Everest EURL,863090844,64,Commerce,2026-06-18,Laurent,0,,,sans annonce,False
+Dauphine EURL,247554669,13,Transport,2026-02-22,Rousseau,0,,,sans annonce,False
+Riviere SARL,444538217,64,Industrie,2026-04-16,Fournier,0,,,sans annonce,False
+Everest SA,168575245,87,Services,2026-06-21,Moreau,0,,,sans annonce,False
+Mistral SA,191651907,13,Numerique,2026-05-08,Leroy,1,2011-09-02,Ventes et cessions,avec annonce ancienne,False
+Opale SA,626918586,38,Services,2026-04-16,Petit,0,,,sans annonce,False
+Jade SA,180006515,34,Sante,2026-04-23,Durand,0,,,sans annonce,False
+Riviere SAS,626918586,51,BTP,2026-06-18,Garnier,0,,,sans annonce,False
+Nacre SARL,378316873,34,Numerique,2026-01-12,Chevalier,0,,,sans annonce,False
+Granit EURL,614576720,49,Numerique,2026-05-13,Leroy,0,,,sans annonce,False
+Dauphine EURL,894950595,21,Transport,2026-03-04,Durand,0,,,sans annonce,False
+Everest SA,378316873,26,Services,2026-03-20,Roux,0,,,sans annonce,False
+Lagon SA,626918586,06,Sante,2026-02-22,Moreau,0,,,sans annonce,False
+Forge EURL,611211133,66,Industrie,2026-05-07,Lambert,0,,,sans annonce,False
+Cedre SARL,894950595,80,Commerce,2026-06-11,Garnier,0,,,sans annonce,False
+Mistral SA,626918586,59,Sante,2026-02-27,Laurent,0,,,sans annonce,False
+Ibis SA,891893170,74,Services,2026-06-08,Fontaine,0,,,sans annonce,False
+Atlas SA,865103320,56,Numerique,2026-02-20,Fontaine,0,,,sans annonce,False
+Nacre SAS,614576720,49,Sante,2026-06-16,,0,,,sans annonce,False
+Jade SAS,796195931,44,Transport,2026-03-22,Garnier,0,,,sans annonce,False
+Everest SAS,568975295,56,Transport,2026-03-21,Durand,0,,,sans annonce,False
+Kaolin SARL,409237903,84,Transport,2026-03-17,Fournier,0,,,sans annonce,False
+Granit SAS,160865004,33,Commerce,2026-05-04,Durand,0,,,sans annonce,False
+Forge SA,455255191,76,Industrie,2026-01-22,Durand,0,,,sans annonce,False
+Nacre EURL,160865004,59,Commerce,2026-01-25,Rousseau,0,,,sans annonce,False
+Forge SARL,665733892,67,Commerce,2026-06-01,Blanc,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Mistral EURL,619693972,25,BTP,2026-01-10,Moreau,0,,,sans annonce,False
+Dauphine SAS,602646098,06,Commerce,2026-03-17,Roux,0,,,sans annonce,False
+Mistral SAS,294699092,67,Sante,2026-02-05,Dubois,0,,,sans annonce,False
+Mistral EURL,294699092,56,BTP,2026-04-11,Leroy,0,,,sans annonce,False
+Lagon SA,339222855,56,Commerce,2026-04-18,Petit,0,,,sans annonce,False
+ Helios SAS ,250295016,68,  BTP  ,2026-04-10,Durand,0,,,sans annonce,False
+Prisme SAS,619693972,37,Numerique,2026-03-07,Chevalier,0,,,sans annonce,False
+Nacre EURL,565404611,64,Commerce,2026-02-25,Bonnet,0,,,sans annonce,False
+Mistral EURL,455255191,54,Numerique,2026-05-04,Leroy,0,,,sans annonce,False
+Atlas SAS,378316873,35,Industrie,2026-05-20,Lambert,0,,,sans annonce,False
+Kaolin EURL,491684615,67,Commerce,2026-03-12,Leroy,0,,,sans annonce,False
+Granit SARL,180006515,33,Commerce,2026-06-25,Simon,0,,,sans annonce,False
+Mistral SA,301549940,74,Industrie,2026-04-23,Petit,0,,,sans annonce,False
+Dauphine SAS,168575245,67,Commerce,2026-01-06,Martin,0,,,sans annonce,False
+Atlas SA,584137931,80,Services,2026-02-26,Laurent,0,,,sans annonce,False
+Granit EURL,565404611,80,Commerce,2026-01-15,Vincent,0,,,sans annonce,False
+Lagon SAS,455255191,13,BTP,2026-04-07,Michel,0,,,sans annonce,False
+Prisme SA,409237903,75,Industrie,2026-04-21,Laurent,0,,,sans annonce,False
+Lagon EURL,630532471,14,Services,2026-06-28,Fournier,0,,,sans annonce,False
+Nacre SAS,796195931,44,Commerce,2026-04-08,Rousseau,0,,,sans annonce,False
+Mistral SARL,894950595,45,Commerce,2026-03-04,Fournier,0,,,sans annonce,False
+Atlas SARL,796195931,29,Numerique,2026-01-12,Garnier,0,,,sans annonce,False
+Lagon SAS,696352156,76,Transport,2026-04-11,Martin,0,,,sans annonce,False
+Granit SAS,140175774,68,BTP,2026-04-23,Laurent,0,,,sans annonce,False
+Granit SAS,696352156,26,Commerce,2026-01-04,Roux,0,,,sans annonce,False
+Opale SAS,378316873,69,Industrie,2026-05-13,Fournier,0,,,sans annonce,False
+Atlas EURL,301549940,84,Industrie,2026-04-05,Garnier,0,,,sans annonce,False
+Dauphine SARL,140175774,59,BTP,2026-04-18,Chevalier,0,,,sans annonce,False
+Forge EURL,398636625,44,Services,2026-05-09,Petit,1,2010-06-10,Ventes et cessions,avec annonce ancienne,False
+Prisme EURL,403735562,86,Commerce,2026-01-06,Simon,0,,,sans annonce,False
+Kaolin EURL,395075384,33,Commerce,2026-04-17,Chevalier,0,,,sans annonce,False
+Atlas SAS,140175774,51,Services,2026-03-09,Bonnet,0,,,sans annonce,False
+Mistral SAS,301549940,68,Numerique,2026-02-22,Moreau,0,,,sans annonce,False
+Granit EURL,630532471,38,Transport,2026-02-03,Fournier,0,,,sans annonce,False
+Cedre SARL,168575245,74,Commerce,2026-06-09,Petit,0,,,sans annonce,False
+Atlas SA,665733892,29,BTP,2026-06-18,Girard,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Cedre EURL,117999863,51,Commerce,2026-02-09,Durand,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Lagon SA,891893170,73,Commerce,2026-01-17,Vincent,0,,,sans annonce,False
+Atlas SA,199870600,25,Industrie,2026-03-18,Garnier,0,,,sans annonce,False
+Granit EURL,619693972,66,Commerce,2026-05-25,Leroy,0,,,sans annonce,False
+Opale SARL,626918586,29,Sante,2026-02-05,Dubois,0,,,sans annonce,False
+Cedre SARL,584137931,33,Industrie,2026-06-02,Lambert,0,,,sans annonce,False
+Prisme SA,584137931,37,Commerce,2026-01-28,Martin,0,,,sans annonce,False
+Dauphine SAS,796195931,29,Commerce,2026-02-06,Moreau,0,,,sans annonce,False
+Mistral EURL,626918586,49,Sante,2026-02-05,Leroy,0,,,sans annonce,False
+Nacre SAS,630532471,25,Transport,2026-05-06,Moreau,0,,,sans annonce,False
+Forge SAS,490772131,25,Industrie,2026-04-08,Roux,0,,,sans annonce,False
+Mistral EURL,490772131,33,Sante,2026-03-26,Blanc,0,,,sans annonce,False
+Riviere SAS,409237903,67,Sante,2026-01-27,Lambert,0,,,sans annonce,False
+Kaolin EURL,619693972,29,Sante,2026-06-05,Dubois,0,,,sans annonce,False
+Helios EURL,294699092,74,Industrie,2026-01-27,Fontaine,0,,,sans annonce,False
+Lagon SA,339222855,87,Industrie,2026-01-18,Chevalier,0,,,sans annonce,False
+Ibis EURL,614576720,87,Services,2026-03-14,Dubois,0,,,sans annonce,False
+Atlas SA,865103320,56,Numerique,2026-02-20,Fontaine,0,,,sans annonce,False
+Granit EURL,665733892,67,Commerce,2026-02-11,Dubois,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Helios EURL,395075384,75,Services,2026-01-10,Moreau,0,,,sans annonce,False
+Granit EURL,894950595,25,BTP,2026-04-23,Lambert,0,,,sans annonce,False
+Ibis SA,250295016,10,Numerique,2026-05-01,Girard,0,,,sans annonce,False
+Jade EURL,891893170,34,Numerique,2026-05-09,Martin,0,,,sans annonce,False
+Jade SA,801969145,51,Commerce,2026-05-20,Petit,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Riviere EURL,796195931,51,Commerce,2026-02-22,Chevalier,0,,,sans annonce,False
+Jade SARL,180006515,34,Commerce,2026-06-08,Martin,0,,,sans annonce,False
+Atlas EURL,894950595,13,Numerique,2026-06-23,Bonnet,0,,,sans annonce,False
+Atlas SA,168575245,13,Sante,2026-01-13,Petit,0,,,sans annonce,False
+Atlas SA,584137931,80,Services,2026-02-26,Laurent,0,,,sans annonce,False
+Everest SA,584137931,59,Industrie,2026-03-05,Moreau,0,,,sans annonce,False
+Lagon SA,117999863,87,BTP,2026-06-13,Girard,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Ibis SA,891893170,80,Industrie,2026-03-14,Moreau,0,,,sans annonce,False
+Opale SA,863090844,75,Transport,2026-06-13,Girard,0,,,sans annonce,False
+Prisme SA,250295016,44,Services,2026-04-15,Rousseau,0,,,sans annonce,False
+Jade SAS,611211133,31,Commerce,2026-05-07,Bonnet,0,,,sans annonce,False
+Lagon SARL,619693972,26,Transport,2026-01-03,Lambert,0,,,sans annonce,False
+Kaolin SARL,117999863,64,Sante,2026-04-17,Fontaine,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Riviere SARL,403735562,64,Industrie,2026-04-18,Lambert,0,,,sans annonce,False
+Forge EURL,160865004,75,Sante,2026-05-21,Fontaine,0,,,sans annonce,False
+Ibis EURL,626918586,54,Transport,2026-05-12,Garnier,0,,,sans annonce,False
+Jade SA,630532471,76,Numerique,2026-05-07,Michel,0,,,sans annonce,False
+Nacre EURL,491684615,49,Transport,2026-04-24,Rousseau,0,,,sans annonce,False
+Lagon SA,584137931,45,Services,2026-03-08,Bonnet,0,,,sans annonce,False
+Everest SARL,474558104,73,Sante,2026-03-28,Simon,0,,,sans annonce,False
+Opale SARL,863090844,68,Numerique,2026-03-01,Blanc,0,,,sans annonce,False
+Opale SAS,619693972,14,Numerique,2026-04-18,Durand,0,,,sans annonce,False
+Opale SAS,378316873,87,Commerce,2026-06-26,Martin,0,,,sans annonce,False
+Dauphine SARL,865103320,25,Services,2026-03-16,Girard,0,,,sans annonce,False
+Atlas SARL,199870600,10,BTP,2026-01-15,Rousseau,0,,,sans annonce,False
+Everest EURL,339222855,14,Transport,2026-02-05,Martin,0,,,sans annonce,False
+Kaolin SARL,403735562,54,Sante,2026-04-13,Roux,0,,,sans annonce,False
+Atlas EURL,665733892,73,Sante,2026-05-22,Laurent,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Opale SAS,301549940,45,Numerique,2026-04-24,Dubois,0,,,sans annonce,False
+Prisme EURL,339222855,44,Services,2026-04-16,Roux,0,,,sans annonce,False
+Lagon SARL,395075384,51,Sante,2026-01-16,Chevalier,0,,,sans annonce,False
+Forge SA,568975295,80,Transport,2026-01-05,Dubois,0,,,sans annonce,False
+Ibis SAS,455255191,13,BTP,2026-06-01,Girard,0,,,sans annonce,False
+Granit SA,611211133,69,BTP,2026-06-03,Petit,0,,,sans annonce,False
+Opale SA,801969145,29,Services,2026-01-02,Girard,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Dauphine SA,568975295,56,Commerce,2026-02-27,Moreau,0,,,sans annonce,False
+Nacre SAS,117999863,64,Commerce,2026-05-11,Martin,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Everest SAS,140175774,59,Commerce,2026-03-11,Simon,0,,,sans annonce,False
+Nacre EURL,565404611,75,Numerique,2026-04-22,Chevalier,0,,,sans annonce,False
+Prisme SAS,191651907,26,Numerique,2026-03-10,Lambert,1,2011-09-02,Ventes et cessions,avec annonce ancienne,False
+Jade SA,801969145,37,Numerique,2026-02-11,Fournier,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Riviere EURL,339222855,21,Numerique,2026-01-23,Petit,0,,,sans annonce,False
+Granit SARL,863090844,51,Industrie,2026-05-21,Laurent,0,,,sans annonce,False
+Granit SARL,398636625,26,Numerique,2026-03-09,Garnier,1,2010-06-10,Ventes et cessions,avec annonce ancienne,False
+Jade EURL,409237903,69,Services,2026-03-22,Michel,0,,,sans annonce,False
+Kaolin SA,491684615,35,Commerce,2026-05-03,Chevalier,0,,,sans annonce,False
+Helios SARL,168575245,68,Industrie,2026-05-15,Laurent,0,,,sans annonce,False
+Forge SA,247554669,06,Transport,2026-06-03,Rousseau,0,,,sans annonce,False
+Lagon SAS,339222855,17,Commerce,2026-03-25,Chevalier,0,,,sans annonce,False
+Nacre SAS,474558104,67,BTP,2026-02-15,Michel,0,,,sans annonce,False
+Opale SA,294699092,33,Commerce,2026-03-17,Garnier,0,,,sans annonce,False
+Riviere EURL,894950595,56,Services,2026-02-06,Lambert,0,,,sans annonce,False
+Dauphine SAS,339222855,37,Numerique,2026-05-03,Petit,0,,,sans annonce,False
+Lagon SARL,490772131,25,Numerique,2026-05-07,Michel,0,,,sans annonce,False
+Kaolin SARL,611211133,74,Industrie,2026-02-05,Moreau,0,,,sans annonce,False
+Prisme SAS,160865004,44,Commerce,2026-04-22,Leroy,0,,,sans annonce,False
+Everest SA,199870600,87,Services,2026-06-25,,0,,,sans annonce,False
+Nacre EURL,180006515,64,Numerique,2026-04-04,Vincent,0,,,sans annonce,False
+Kaolin SA,626918586,87,Commerce,2026-01-19,Laurent,0,,,sans annonce,False
+Everest SA,199870600,64,Commerce,2026-02-21,Moreau,0,,,sans annonce,False
+Jade EURL,395075384,34,Commerce,2026-03-02,Dubois,0,,,sans annonce,False
+Lagon SARL,180006515,56,Numerique,2026-05-03,Laurent,0,,,sans annonce,False
+Opale SAS,490772131,76,Sante,2026-02-08,Vincent,0,,,sans annonce,False
+Lagon SARL,630532471,59,Transport,2026-03-16,Fournier,0,,,sans annonce,False
+Ibis SA,378316873,51,Sante,2026-02-07,Durand,0,,,sans annonce,False
+Granit SARL,491684615,64,Numerique,2026-03-15,Moreau,0,,,sans annonce,False
+Atlas SAS,894950595,68,Services,2026-01-14,Simon,0,,,sans annonce,False
+Atlas SARL,602646098,34,BTP,2026-02-28,Leroy,0,,,sans annonce,False
+Atlas EURL,894950595,68,Industrie,2026-04-10,Michel,0,,,sans annonce,False
+Jade SA,395075384,56,Industrie,2026-01-09,Laurent,0,,,sans annonce,False
+Atlas EURL,894950595,13,Numerique,2026-06-23,Bonnet,0,,,sans annonce,False
+Atlas EURL,301549940,37,Transport,2026-03-06,Garnier,0,,,sans annonce,False
+Jade SAS,191651907,80,Transport,2026-03-20,Moreau,1,2011-09-02,Ventes et cessions,avec annonce ancienne,False
+Forge SARL,477434185,31,Industrie,2026-01-09,Dubois,0,,,sans annonce,False
+Helios SA,395075384,13,Services,2026-02-10,Chevalier,0,,,sans annonce,False
+Riviere EURL,894950595,56,Services,2026-02-06,Lambert,0,,,sans annonce,False
+Forge SAS,378316873,87,Sante,2026-06-27,Michel,0,,,sans annonce,False
+Everest SAS,191651907,29,BTP,2026-02-20,Bonnet,1,2011-09-02,Ventes et cessions,avec annonce ancienne,False
+Riviere SARL,403735562,06,Sante,2026-02-11,Petit,0,,,sans annonce,False
+Jade SAS,117999863,14,Industrie,2026-05-10,Chevalier,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Kaolin SA,398636625,17,Sante,2026-01-17,Laurent,1,2010-06-10,Ventes et cessions,avec annonce ancienne,False
+Jade SA,665733892,26,Industrie,2026-01-16,Moreau,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Jade EURL,801969145,45,Industrie,2026-02-07,Simon,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Jade SARL,168575245,80,Commerce,2026-04-26,Roux,0,,,sans annonce,False
+Forge SAS,584137931,33,Sante,2026-02-19,Simon,0,,,sans annonce,False
+Nacre SARL,626918586,33,Industrie,2026-04-28,Michel,0,,,sans annonce,False
+Riviere SAS,455255191,29,Sante,2026-02-23,Vincent,0,,,sans annonce,False
+Everest SA,117999863,38,Commerce,2026-03-24,Moreau,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Jade EURL,191651907,45,Commerce,2026-06-20,Bonnet,1,2011-09-02,Ventes et cessions,avec annonce ancienne,False
+Opale SA,294699092,29,BTP,2026-04-22,Chevalier,0,,,sans annonce,False
+Prisme EURL,294699092,73,BTP,2026-04-24,Petit,0,,,sans annonce,False
+Prisme EURL,117999863,35,Numerique,2026-02-05,Simon,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Nacre EURL,491684615,49,Transport,2026-04-24,Rousseau,0,,,sans annonce,False
+Granit SARL,796195931,75,Numerique,2026-01-10,Petit,0,,,sans annonce,False
+Atlas SAS,568975295,56,Services,2026-04-18,Chevalier,0,,,sans annonce,False
+Atlas SA,619693972,54,BTP,2026-04-12,Roux,0,,,sans annonce,False
+Riviere SARL,565404611,87,Commerce,2026-03-02,Leroy,0,,,sans annonce,False
+Atlas SAS,160865004,76,Commerce,2026-02-05,Simon,0,,,sans annonce,False
+Cedre SAS,247554669,13,Commerce,2026-01-19,Bonnet,0,,,sans annonce,False
+Riviere EURL,568975295,51,Commerce,2026-01-10,Moreau,0,,,sans annonce,False
+Riviere SARL,584137931,87,Commerce,2026-02-08,Garnier,0,,,sans annonce,False
+Jade SA,584137931,33,Services,2026-03-15,Fontaine,0,,,sans annonce,False
+Riviere SAS,168575245,49,Services,2026-06-27,Rousseau,0,,,sans annonce,False
+Mistral EURL,491684615,69,Commerce,2026-01-26,Lambert,0,,,sans annonce,False
+Opale SARL,199870600,69,BTP,2026-01-15,Martin,0,,,sans annonce,False
+Kaolin SARL,891893170,74,Transport,2026-05-25,Lambert,0,,,sans annonce,False
+Prisme SAS,490772131,87,Numerique,2026-02-24,Michel,0,,,sans annonce,False
+ Ibis EURL ,891893170,38,  SANTE  ,2026-01-23,Durand,0,,,sans annonce,False
+Riviere SA,378316873,86,Numerique,2026-02-09,Durand,0,,,sans annonce,False
+Ibis SARL,602646098,54,Commerce,2026-03-11,Bonnet,0,,,sans annonce,False
+Helios SARL,665733892,64,Industrie,2026-01-06,Durand,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Atlas SAS,891893170,17,Sante,2026-02-08,Chevalier,0,,,sans annonce,False
+Riviere EURL,395075384,29,Transport,2026-01-03,Rousseau,0,,,sans annonce,False
+Jade SA,602646098,84,Commerce,2026-02-21,Roux,0,,,sans annonce,False
+Opale EURL,841099860,67,Sante,2026-03-06,Blanc,0,,,sans annonce,False
+Ibis SAS,614576720,66,BTP,2026-05-02,Laurent,0,,,sans annonce,False
+Lagon EURL,291992750,87,Transport,2026-06-15,Michel,0,,,sans annonce,False
+Prisme EURL,891893170,64,Services,2026-02-08,Blanc,0,,,sans annonce,False
+Lagon SA,477434185,45,Sante,2026-05-01,Rousseau,0,,,sans annonce,False
+Kaolin SA,168575245,56,BTP,2026-04-08,Rousseau,0,,,sans annonce,False
+Atlas EURL,626918586,35,Numerique,2026-04-23,Chevalier,0,,,sans annonce,False
+Jade SARL,199870600,51,Industrie,2026-06-12,Fournier,0,,,sans annonce,False
+Jade SARL,180006515,74,Transport,2026-02-16,Fournier,0,,,sans annonce,False
+Mistral EURL,117999863,64,Commerce,2026-06-02,Lambert,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Riviere SARL,565404611,13,Transport,2026-02-23,Durand,0,,,sans annonce,False
+Granit SARL,398636625,26,Numerique,2026-03-09,Garnier,1,2010-06-10,Ventes et cessions,avec annonce ancienne,False
+Cedre SARL,665733892,64,Sante,2026-05-01,Blanc,1,2019-10-18,Procédures collectives,avec annonce ancienne,False
+Helios SAS,602646098,51,Numerique,2026-06-24,Garnier,0,,,sans annonce,False
+Kaolin SA,801969145,57,Commerce,2026-04-26,Durand,5,2025-10-10,Ventes et cessions,avec annonce ancienne,False
+Forge SARL,611211133,56,Services,2026-01-25,Martin,0,,,sans annonce,False
