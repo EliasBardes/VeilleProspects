@@ -5,6 +5,7 @@ from traitement.lecture import (
     valider_departements,
     valider_dates
 )
+from traitement.analyse import compter_prospects_par_segment
 
 if __name__ == "__main__":
 
@@ -24,3 +25,14 @@ if __name__ == "__main__":
 
     # Affichage des données validées
     print(df.head())
+
+
+
+
+
+    # 5. Nombre de prospects par segment et par catégorie
+
+    resultats = compter_prospects_par_segment(df)
+
+    print("\nNombre de prospects par segment et par catégorie :")
+    print(resultats.to_string(index=False))
